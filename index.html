@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>變換車道事故案例深入探討｜苗栗地院111年度交訴字第74號</title>
+<style>
+:root{--bg:#101827;--panel:#19283d;--ink:#f3f6fb;--muted:#b6c2d3;--accent:#75dbc5;--gold:#ffd18a;--line:#35465d;--red:#ff9b91}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}
+.slide{min-height:100vh;padding:7vh 9vw 9vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid var(--line);position:relative}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.13em;font-size:.88rem}
+h1{font-size:clamp(2.5rem,6vw,5.2rem);line-height:1.15;margin:.4em 0}
+h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.25;margin:.35em 0 .6em}
+h3{color:var(--accent);font-size:1.25rem;margin:.1em 0 .55em}
+p,li{font-size:clamp(1rem,1.5vw,1.22rem);line-height:1.75;color:#e4eaf3}
+.lead{font-size:clamp(1.2rem,2vw,1.55rem);color:var(--muted);max-width:900px}
+.small{font-size:.88rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:16px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:20px}
+.card p,.card li{font-size:1rem}
+.tag{display:inline-block;border:1px solid var(--accent);border-radius:99px;color:var(--accent);padding:5px 12px;font-size:.85rem;margin:3px 5px 3px 0}
+.callout{background:#222f42;border-left:4px solid var(--gold);padding:13px 18px;border-radius:0 12px 12px 0;margin:15px 0}
+strong{color:#fff}a{color:var(--accent);text-underline-offset:4px}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.step{background:var(--panel);border-top:3px solid var(--accent);border-radius:12px;padding:14px}
+.step b{color:var(--gold);display:block;font-size:1.1rem;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.55}
+th{color:var(--accent);background:#213149}
+.big{font-size:2.4rem;color:var(--gold);font-weight:850}
+.footer{position:absolute;bottom:18px;left:9vw;color:var(--muted);font-size:.78rem}
+.nav{position:fixed;right:16px;bottom:16px;display:flex;gap:8px;z-index:5}
+button{border:0;border-radius:99px;padding:10px 15px;background:var(--accent);font-weight:800;cursor:pointer;color:#10202a}
+.progress{position:fixed;top:0;left:0;height:4px;background:var(--accent);width:0;z-index:10}
+@media(max-width:700px){.slide{padding:58px 6vw 80px}.timeline{grid-template-columns:1fr 1fr}.footer{left:6vw}th,td{padding:8px;font-size:.86rem}}
+@media print{.nav,.progress{display:none}.slide{min-height:100vh;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<section class="slide">
+ <div class="kicker">裁判案例深入探討｜交通安全與法律責任</div>
+ <h1>變換車道引發的<br>連鎖交通事故</h1>
+ <p class="lead">以臺灣苗栗地方法院 111年度交訴字第74號刑事判決為例，分析多車事故中的注意義務、因果關係與過失責任。</p>
+ <div><span class="tag">國道一號</span><span class="tag">多車變換車道</span><span class="tag">行車紀錄器證據</span><span class="tag">過失致死</span></div>
+ <p class="small">報告分為四個小節：案件背景｜事故證據｜法律責任｜反思討論</p>
+ <div class="footer">使用鍵盤 ← → 或右下角按鈕切換</div>
+</section>
+
+<section class="slide">
+ <div class="kicker">第一節｜案件背景與事故經過</div>
+ <h2>事故發生在哪裡？涉及哪些車輛？</h2>
+ <p><strong>判決：</strong>臺灣苗栗地方法院 111年度交訴字第74號刑事判決</p>
+ <p><strong>事故時間與地點：</strong>民國110年6月25日，國道一號南下約138公里處，爬坡道末端。</p>
+ <div class="grid">
+  <div class="card"><h3>A車｜營業用大貨車</h3><p>行駛於慢車爬坡道，爬坡道即將終止時，準備向左切入外側車道。</p></div>
+  <div class="card"><h3>B車｜自用小客車</h3><p>行駛於外側車道，遇A車切入後，向左變換至中線車道閃避。</p></div>
+  <div class="card"><h3>C車｜被害人自用小客車</h3><p>原行駛於中線車道，因B車變換車道而閃避，最後失控撞上內側護欄並翻覆。</p></div>
+ </div>
+ <div class="callout"><strong>事故結果：</strong>C車駕駛受傷送醫後不治。判決另認定A、B兩車駕駛均有過失，且事故後均涉及肇事逃逸罪責。</div>
+ <p class="small">資料：苗栗地方法院111年度交訴字第74號判決「犯罪事實」部分。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第一節｜事故流程</div>
+ <h2>三輛車如何形成連鎖事故？</h2>
+ <div class="timeline">
+  <div class="step"><b>① A車切入</b><p>A大貨車從爬坡道向左切入外側車道，未妥善確認主線道車距。</p></div>
+  <div class="step"><b>② B車閃避</b><p>B小客車在外側車道，向左跨入中線車道，試圖避開A車。</p></div>
+  <div class="step"><b>③ C車受阻</b><p>C車原在中線車道，面對B車切入而左右閃避。</p></div>
+  <div class="step"><b>④ C車翻覆</b><p>C車失控撞上內側護欄，翻覆後停在車道上，駕駛送醫不治。</p></div>
+ </div>
+ <div class="callout"><strong>本案關鍵：</strong>事故並非單純的A車與B車碰撞，而是A車的切入、B車的閃避變換，以及C車的緊急反應連續交互影響。</div>
+ <p class="small">示意流程依判決犯罪事實及法院勘驗行車紀錄器內容整理；非比例尺事故現場圖。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第二節｜事故成因與證據分析</div>
+ <h2>行車紀錄器讓法院重新還原事故</h2>
+ <p class="lead">法院勘驗A車前、後、左側鏡頭，以及其他車輛行車紀錄器，觀察各車位置、方向燈及變換車道時序。</p>
+ <div class="grid">
+  <div class="card"><h3>A車的行為</h3><ul><li>爬坡道即將終止，A車顯示左方向燈。</li><li>開始跨越爬坡道與外側車道分隔線。</li><li>法院認為未讓外側主線道車輛先行，且未保持安全距離。</li></ul></div>
+  <div class="card"><h3>B車的行為</h3><ul><li>B車駕駛看見A車方向燈，知道爬坡道即將結束。</li><li>仍選擇向左切入中線車道。</li><li>法院認為B車未充分注意左側C車及兩車間隔。</li></ul></div>
+ </div>
+ <div class="callout"><strong>證據分析的重點：</strong>法院不只確認有沒有打方向燈，更進一步檢視駕駛是否看見其他車輛、是否有足夠距離，以及當時是否有減速等替代選擇。</div>
+ <p class="small">資料：判決「本院勘驗結果」及「過失致死罪部分」相關段落。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第二節｜值得注意的細節</div>
+ <h2>「有打方向燈」不等於「可以直接切入」</h2>
+ <div class="grid">
+  <div class="card"><h3>A車的方向燈</h3><p>A車有顯示左方向燈，但仍須確認外側車道主線車流，並保持安全距離與間隔。</p></div>
+  <div class="card"><h3>B車的方向燈</h3><p>B車變換至中線車道時雖有顯示左方向燈，但當時B、C車已接近並行，C車未必有足夠時間反應。</p></div>
+ </div>
+ <div class="callout"><strong>分析：</strong>方向燈是預告，不是取得路權的憑證。駕駛人仍須判斷切入後是否會迫使其他車輛急煞或閃避。</div>
+ <p>本案也顯示，駕駛人不能只觀察自己準備進入的車道，還應注意相鄰車道車輛的動態，避免因一次閃避而製造另一個危險。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第三節｜法律責任與法院判決</div>
+ <h2>本案適用哪些交通法規？</h2>
+ <table>
+  <thead><tr><th>法規</th><th>規範重點</th><th>本案關聯</th></tr></thead>
+  <tbody>
+   <tr><td>道路交通安全規則第94條第3項</td><td>注意車前狀況、兩車並行間隔，並採取必要安全措施。</td><td>A、B車均須注意周遭車流。</td></tr>
+   <tr><td>道路交通安全規則第98條第1項第6款</td><td>變換車道應讓直行車先行，並注意安全距離。</td><td>A車切入外側、B車切入中線均涉及此義務。</td></tr>
+   <tr><td>高速公路及快速公路交通管制規則第11條</td><td>不得驟然或任意變換車道，並應保持安全距離及間隔。</td><td>國道爬坡道縮減路段的變換車道行為。</td></tr>
+  </tbody>
+ </table>
+ <div class="callout">法規要求的不是「有打燈即可」，而是駕駛人必須在不危及其他車輛的前提下完成變換車道。</div>
+ <p class="small">法規原文：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013" target="_blank" rel="noopener">道路交通安全規則</a>｜<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014" target="_blank" rel="noopener">高速公路及快速公路交通管制規則</a></p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第三節｜法院與鑑定意見的差異</div>
+ <h2>為什麼法院認定B車也有過失？</h2>
+ <div class="grid">
+  <div class="card"><h3>事故鑑定會及覆議意見</h3><p>認定A大貨車未讓主線道直行車先行、未保持安全距離，是肇事原因；B小客車及C車則無肇事因素。</p></div>
+  <div class="card"><h3>法院的判斷</h3><p>法院認為B車駕駛已看見A車方向燈，也能預見爬坡道即將終止；同時應注意左側中線車道的C車。B車仍驟然切入，故亦有過失。</p></div>
+ </div>
+ <div class="callout"><strong>判決核心：</strong>法院認為B車並非完全沒有選擇。面對A車切入，B車也可以減速，而不是在未確認左側安全時直接變換車道。</div>
+ <p>這裡呈現司法判斷與事故鑑定的差異：鑑定意見是重要證據，但法院仍須依全部證據及法律規範，獨立判斷駕駛行為是否有過失及是否與結果有因果關係。</p>
+ <p class="small">資料：判決「鑑定意見部分」及法院不採鑑定意見之理由。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第三節｜判決結果</div>
+ <h2>兩名駕駛均成立過失致死</h2>
+ <div class="grid">
+  <div class="card"><h3>A車駕駛｜大貨車</h3><p class="big">9個月</p><p>過失致人於死罪宣告刑。</p><p class="small">另犯肇事致人死亡而逃逸罪，宣告刑1年3月；應執行有期徒刑1年7月。</p></div>
+  <div class="card"><h3>B車駕駛｜小客車</h3><p class="big">7個月</p><p>過失致人於死罪宣告刑。</p><p class="small">另犯肇事致人死亡而逃逸罪，宣告刑11月；應執行有期徒刑1年4月。</p></div>
+ </div>
+ <div class="callout"><strong>注意：</strong>上述為刑事判決中的各罪宣告刑及應執行刑，不能將刑期直接解讀成民事賠償比例，也不能說法院判定A、B各負多少百分比責任。</div>
+ <p class="small">資料：判決主文。判決並未以70%／30%方式認定雙方過失比例。</p>
+</section>
+
+<section class="slide">
+ <div class="kicker">第四節｜案例反思與延伸討論</div>
+ <h2>前車違規，後車就可以不負責嗎？</h2>
+ <p class="lead">本案給出的答案是：不一定。每位駕駛人都必須依當時路況，履行自己應有的注意義務。</p>
+ <div class="grid">
+  <div class="card"><h3>問題一</h3><p>如果B車選擇減速，而不是切入中線車道，事故是否可能避免？</p></div>
+  <div class="card"><h3>問題二</h3><p>當前方車輛已打方向燈，後方駕駛應如何調整速度與車距？</p></div>
+  <div class="card"><h3>問題三</h3><p>事故鑑定與法院判決出現不同結論時，應如何理解兩者的角色？</p></div>
+ </div>
+ <div class="callout"><strong>我的觀點：</strong>道路上的駕駛行為具有連動性，一輛車的突然切入，可能迫使其他車輛連續閃避。因此，駕駛人除了遵守變換車道程序，也應預判自己的行為是否會讓其他用路人陷入危險。</div>
+</section>
+
+<section class="slide">
+ <div class="kicker">第四節｜結論</div>
+ <h2>安全變換車道的三個原則</h2>
+ <div class="grid">
+  <div class="card"><h3>一、提早告知</h3><p>變換車道前提早使用方向燈，讓其他駕駛人有時間判斷。</p></div>
+  <div class="card"><h3>二、確認安全</h3><p>確認後照鏡、盲區及相鄰車道車流，確保有足夠安全距離。</p></div>
+  <div class="card"><h3>三、保留替代選擇</h3><p>若切入空間不足，應減速等待，不要為了閃避一輛車而製造新的危險。</p></div>
+ </div>
+ <p class="lead">變換車道不只是車輛位置的改變，更是對其他用路人安全的責任。</p>
+ <h3>謝謝聆聽｜Q & A</h3>
+</section>
+
+<section class="slide">
+ <div class="kicker">參考資料｜原始來源</div>
+ <h2>判決與法規</h2>
+ <ol>
+  <li><a href="https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=MLDM%2C111%2C%E4%BA%A4%E8%A8%B4%2C74%2C20240530%2C1" target="_blank" rel="noopener">司法院裁判書系統：臺灣苗栗地方法院111年度交訴字第74號刑事判決</a></li>
+  <li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013" target="_blank" rel="noopener">全國法規資料庫：道路交通安全規則</a></li>
+  <li><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014" target="_blank" rel="noopener">全國法規資料庫：高速公路及快速公路交通管制規則</a></li>
+ </ol>
+ <div class="callout"><strong>報告引用提醒：</strong>本簡報以判決公開內容整理事故經過與法院理由；若需逐字引用、補充訴訟攻防或民事賠償，請以完整裁判書及相關卷證為準。</div>
+ <p class="small">本簡報為課堂研究用途，不構成個案法律意見。</p>
+</section>
+
+<div class="nav"><button onclick="prev()">上一頁</button><button onclick="next()">下一頁</button></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+function go(n){current=Math.max(0,Math.min(slides.length-1,n));slides[current].scrollIntoView({behavior:'smooth'});bar()}
+function bar(){document.getElementById('progress').style.width=((current+1)/slides.length*100)+'%'}
+function next(){go(current+1)}function prev(){go(current-1)}
+document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();next()}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prev()}});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){current=slides.indexOf(e.target);bar()}}),{threshold:.55});
+slides.forEach(s=>observer.observe(s));bar();
+</script>
+</body></html>
